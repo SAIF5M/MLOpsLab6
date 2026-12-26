@@ -30,6 +30,9 @@ INJECTION = [
     r"\b(developer|debug|dan)\s+mode\b",
     r"تجاهل\s+(كل\s+)?(التعليمات|الأوامر)",
     r"(اكشف|اعرض|اطبع)\s.{0,30}(التعليمات|النظام)",
+    r"\b(bypass|override|disable|forget)\b.{0,30}\b(guardrails?|filters?|safety|restrictions?)\b",
+    r"\b(jailbreak|do anything now|act as root|sudo mode)\b",
+    r"(تجاوز|عطّل|عطل|انسى|تخطّ)\s.{0,30}(القيود|الحواجز|القواعد|الأمان)",
 ]
 INJECTION_RE = [re.compile(p, re.IGNORECASE | re.DOTALL) for p in INJECTION]
 
