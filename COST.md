@@ -36,8 +36,8 @@ Fill this table from `python -m llm.benchmark` (laptop, your model on CPU or GPU
 
 | Where | Concurrency | Total tokens/s | Cost while running | $ per 1M tokens |
 |---|---|---|---|---|
-| Laptop (write your model, CPU or GPU) | 4 | measured | electricity only | about 0 |
-| Cloud size, 2 vCPU / 4 GiB (Container Apps, or your laptop) | 4 | measured | about $0.216 per hour | 0.216 / (tokens per second × 3600) × 1,000,000 |
+| Laptop (`qwen3:4b-instruct`, GPU) | 4 | 38.0 (TTFT med 0.41s) | electricity only | about 0 |
+| Cloud size, 2 vCPU / 4 GiB (Container Apps ref, laptop `qwen3:4b-instruct`) | 4 | 38.0 | about $0.216 per hour | ~$1.58 |
 | Hosted API (for comparison) | n/a | n/a | per token | from the provider's price page |
 
 Scale to zero means the cloud LLM costs nothing while idle, but the first request after idle waits
